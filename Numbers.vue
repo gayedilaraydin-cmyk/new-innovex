@@ -1,32 +1,28 @@
 <template>
-  <section class="numbers-crev section-padding pt-0">
+  <section class="numbers-crev section-padding o-hidden">
     <div class="container">
       <div class="row lg-marg justify-content-center">
-        <div class="col-lg-4 col-md-6">
-          <div class="item text-center md-mb50">
-            <div class="o-hidden">
-              <h3 class="stroke">100%</h3>
-            </div>
-            <h6 class="p-color sub-title">Clients Satisfaction</h6>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-6">
-          <div class="item text-center md-mb50">
-            <div class="o-hidden">
-              <h3 class="stroke">6700</h3>
-            </div>
-            <h6 class="p-color sub-title">Projects Completed</h6>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-6">
+        <div
+          v-for="(item, index) in items"
+          :key="index"
+          :class="['col-lg-4 col-md-6', { 'md-mb50': index < 2 }]"
+        >
           <div class="item text-center">
             <div class="o-hidden">
-              <h3 class="stroke">34 +</h3>
+              <h3 class="stroke">{{ item.value }}</h3>
             </div>
-            <h6 class="p-color sub-title">Awards achievement</h6>
+            <h6 class="p-color sub-title">{{ item.subtitle }}</h6>
           </div>
         </div>
       </div>
     </div>
   </section>
 </template>
+
+<script setup>
+const items = [
+  { value: '100%', subtitle: 'Clients Satisfaction' },
+  { value: '6700', subtitle: 'Projects Completed' },
+  { value: '34 +', subtitle: 'Awards Achievement' },
+];
+</script>

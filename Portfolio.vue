@@ -1,80 +1,182 @@
 <template>
-  <section class="work-crev section-padding">
-    <div class="container position-re pb-80">
-      <div class="sec-head mb-80">
-        <div class="d-flex align-items-center">
-          <div>
-            <span class="sub-title main-color mb-5">Our Portfolio</span>
-            <h3 class="fw-600 fz-50 text-u d-rotate wow">
-              <span class="rotate-text">
-                Selected <span class="fw-200">Works.</span>
-              </span>
-            </h3>
+  <section class="work-minimal section-padding pb-40">
+    <div class="container">
+      <div class="row mb-80">
+        <div class="col-lg-4">
+          <div class="sec-head">
+            <h6 class="sub-title main-color mb-10">DISCOVER OUR CASES</h6>
+            <h3>Latest Projects</h3>
           </div>
-          <div class="ml-auto">
-            <div class="swiper-arrow-control">
-              <div class="swiper-button-prev">
-                <span class="ti-arrow-left"></span>
-              </div>
-              <div class="swiper-button-next">
-                <span class="ti-arrow-right"></span>
-              </div>
+        </div>
+        <div
+          class="filtering col-lg-8 d-flex justify-content-end align-items-end"
+        >
+          <div>
+            <div class="filter">
+              <span data-filter="*" class="active" data-count="08"> All </span>
+              <span data-filter=".design" data-count="03"> Design </span>
+              <span data-filter=".development" data-count="02">
+                Development
+              </span>
+              <span data-filter=".marketing" data-count="03"> Marketing </span>
             </div>
           </div>
         </div>
       </div>
-      <div class="work-swiper out-right">
-        <Swiper loop v-bind="swiperOptions">
-          <SwiperSlide v-for="(item, i) in data" :key="i" class="swiper-slide">
-            <div class="item d-flex align-items-center">
-              <div class="cont">
-                <h6 class="sub-title main-color mb-15">UI/UX Design</h6>
-                <h2>
-                  {{ item.title }} <br />
-                  {{ item.subTitle }}
-                </h2>
-                <a
-                  href="/project-details"
-                  class="butn-crev d-flex align-items-center mt-30"
-                >
-                  <span class="hover-this">
-                    <span class="circle hover-anim">
-                      <i class="ti-arrow-top-right"></i>
-                    </span>
-                  </span>
-                  <span class="text">View Project</span>
-                </a>
-              </div>
-              <div class="img">
-                <img :src="item.img" alt="" class="radius-15" />
+    </div>
+    <div class="container-xxl">
+      <div class="gallery2 row sm-marg">
+        <div class="col-lg-6 items design">
+          <div class="item mt-10">
+            <div class="img">
+              <img src="/assets/imgs/works/4/h1.jpg" alt="" />
+              <div class="cont inline d-flex align-items-center">
+                <div>
+                  <h5>
+                    <a href="/project-details">Nice guy with a smile</a>
+                  </h5>
+                </div>
+                <div class="ml-auto">
+                  <p>
+                    <a href="/project-details">Graphic Designing</a>
+                  </p>
+                </div>
               </div>
             </div>
-          </SwiperSlide>
-        </Swiper>
-        <div class="swiper-pagination"></div>
+          </div>
+        </div>
+        <div class="col-lg-3 items width2 marketing">
+          <div class="item mt-10">
+            <div class="img">
+              <img src="/assets/imgs/works/4/1.jpg" alt="" />
+              <div class="cont">
+                <h5>
+                  <a href="/project-details">A Nice guy</a>
+                </h5>
+                <p>
+                  <a href="/project-details">Graphic Design</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 items width2 design">
+          <div class="item mt-10">
+            <div class="img">
+              <img src="/assets/imgs/works/4/2.jpg" alt="" />
+              <div class="cont">
+                <h5>
+                  <a href="/project-details">A Nice guy</a>
+                </h5>
+                <p>
+                  <a href="/project-details">Graphic Design</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 items width2 design">
+          <div class="item mt-10">
+            <div class="img">
+              <img src="/assets/imgs/works/4/3.jpg" alt="" />
+              <div class="cont">
+                <h5>
+                  <a href="/project-details">A Nice guy</a>
+                </h5>
+                <p>
+                  <a href="/project-details">Graphic Design</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 items width2 marketing">
+          <div class="item mt-10">
+            <div class="img">
+              <img src="/assets/imgs/works/4/4.jpg" alt="" />
+              <div class="cont">
+                <h5>
+                  <a href="/project-details">A Nice guy</a>
+                </h5>
+                <p>
+                  <a href="/project-details">Graphic Design</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 items marketing">
+          <div class="item mt-10">
+            <div class="img">
+              <img src="/assets/imgs/works/4/h2.jpg" alt="" />
+              <div class="cont inline d-flex align-items-center">
+                <div>
+                  <h5>
+                    <a href="/project-details">Nice guy with a smile</a>
+                  </h5>
+                </div>
+                <div class="ml-auto">
+                  <p>
+                    <a href="/project-details">Graphic Designing</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 items development">
+          <div class="item mt-10">
+            <div class="img">
+              <img src="/assets/imgs/works/4/h3.jpg" alt="" />
+              <div class="cont inline d-flex align-items-center">
+                <div>
+                  <h5>
+                    <a href="/project-details">Nice guy with a smile</a>
+                  </h5>
+                </div>
+                <div class="ml-auto">
+                  <p>
+                    <a href="/project-details">Graphic Designing</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 items development">
+          <div class="item mt-10">
+            <div class="img">
+              <img src="/assets/imgs/works/4/h4.jpg" alt="" />
+              <div class="cont inline d-flex align-items-center">
+                <div>
+                  <h5>
+                    <a href="/project-details">Nice guy with a smile</a>
+                  </h5>
+                </div>
+                <div class="ml-auto">
+                  <p>
+                    <a href="/project-details">Graphic Designing</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 </template>
 
 <script setup>
-import data from '../../data/portfolios/works1.json';
-import { Swiper, SwiperSlide } from 'swiper/vue';
-import { Navigation, Pagination } from 'swiper';
-const swiperOptions = {
-  modules: [Navigation, Pagination],
-  slidesPerView: 1,
-  loop: true,
-  speed: 1000,
-  centeredSlides: false,
-  spaceBetween: 30,
-  navigation: {
-    nextEl: '.testimonials .swiper-button-next',
-    prevEl: '.testimonials .swiper-button-prev',
-  },
-  pagination: {
-    el: '.swiper-pagination',
-    type: 'progressbar',
-  },
-};
+// You can include your initIsotope function here
+import initIsotope2 from '@/common/initIsotope2';
+
+// Ensure the initIsotope function is called after the component is mounted
+onMounted(() => {
+  initIsotope2();
+});
 </script>
+
+<style scoped>
+/* Add your styles here */
+</style>

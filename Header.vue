@@ -1,29 +1,21 @@
 <template>
   <header
-    class="header pre-header bg-img valign"
-    data-background="/landing-preview/img/bg.jpg"
-    data-overlay-dark="7"
+    class="header-project bg-img d-flex align-items-end"
+    data-background="/assets/imgs/works/3/1.jpg"
+    data-overlay-dark="9"
   >
-    <div class="container ontop">
-      <div class="row mb-40">
-        <div class="col-lg-8 valign">
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
           <div class="caption">
-            <h1>
-              The Ultimate
-              <span class="fw-200">Creative Portfolio</span> Nuxtjs Template is
-              Here
-            </h1>
+            <h1>Technology Process</h1>
           </div>
         </div>
       </div>
-      <h2>Webfolio</h2>
     </div>
-    <div
-      class="img-header bg-img"
-      data-background="/landing-preview/img/head.png"
-    ></div>
   </header>
 </template>
+
 <script setup>
 import loadBackgroudImages from '@/common/loadBackgroudImages';
 onMounted(() => {
